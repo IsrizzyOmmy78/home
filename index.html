@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SpareHub — Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- menu bar moved above content -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">⚙️</div>
+      <div>
+        <div class="brand-name">SpareHub</div>
+        <div class="brand-tag">Online Motor Spare Parts Trading</div>
+      </div>
+    </div>
+    <!-- no navigation in header, using bottom bar instead -->
+  </header>
+
+  <main class="layout dashboard">
+    <section class="ai-finder" aria-label="AI finder">
+      <h2>AI Part Finder</h2>
+      <p>Describe your issue or upload a photo and our AI will suggest matching spare parts.</p>
+      <button class="btn">Try AI Finder</button>
+    </section>
+
+    <section class="search-container">
+      <input id="brandSearch" class="search-input" type="text" placeholder="Search spare part by brand..." aria-label="Search by brand" />
+      
+    <section class="categories">
+      <div class="category-card">Engines</div>
+      <div class="category-card">Brakes</div>
+      <div class="category-card">Suspension</div>
+      <div class="category-card">Electrical</div>
+      <div class="category-card">Body</div>
+      <div class="category-card">Wheels &amp; Tires</div>
+    </section>
+  </main>
+
+    </section>
+
+  <!-- bottom navigation restored -->
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <a href="dashboard.html"><span>🏠</span><span>Home</span></a>
+    <a href="#search"><span>🔍</span><span>Search</span></a>
+    <a href="#cart"><span>🛒</span><span>Cart</span></a>
+    <a href="#chat"><span>💬</span><span>Chat</span></a>
+    <a href="#profile"><span>👤</span><span>Profile</span></a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
